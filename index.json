@@ -3,10 +3,10 @@
   "name": "untitled-title-screen",
   "kind": "title_screen",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T15:22:23.103219+00:00",
+  "updatedAt": "2026-11-28T16:39:09.226310+00:00",
   "bundleCount": 29,
   "fileCount": 1308,
-  "totalBytes": 826426045,
+  "totalBytes": 1127270430,
   "files": [
     {
       "path": "anniversary_2nd_bg/2nd_anv_title_fix_03-019.usm",
@@ -621,14 +621,6 @@
       "bundleName": "title_screen/anniversary_2nd_bg",
       "sha256": "8c87d111826a99971fdf76da7086bfb373bed2ca9e5c07b9c2dceefe3f223b9b",
       "size": 262144,
-      "width": null,
-      "height": null
-    },
-    {
-      "path": "anniversary_2nd_bg/2nd_anv_title_fix_03-001.mp4",
-      "bundleName": "title_screen/anniversary_2nd_bg",
-      "sha256": "b33ac944a595893a4e1bdd5cafbf4ef9e230cc49328de724ae57e8e4cd2992cd",
-      "size": 126646,
       "width": null,
       "height": null
     },
@@ -1913,14 +1905,6 @@
       "height": null
     },
     {
-      "path": "anniversary_2nd_bg/2nd_anv_title_fix2-001.mp4",
-      "bundleName": "title_screen/anniversary_2nd_bg",
-      "sha256": "a6d0a5af0637e1331b0a441bdeba8b8a7fd32671117310677d564d909e3d8c82",
-      "size": 128143,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "anniversary_2nd_bg/2nd_anv_title_fix_03-101.usm",
       "bundleName": "title_screen/anniversary_2nd_bg",
       "sha256": "e0939de0e819727edd0588b926cd01ac97dbf5c29268d82619d71110544b48ba",
@@ -1997,6 +1981,22 @@
       "bundleName": "title_screen/anniversary_2nd_bg",
       "sha256": "972e77a8b138fe70431ce553abfb914fbe768a9b57a2b361c1118ae4ecbd96ae",
       "size": 262144,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "anniversary_2nd_bg/2nd_anv_title_fix_03.mp4",
+      "bundleName": "title_screen/anniversary_2nd_bg",
+      "sha256": "f0f52519ea0e99076f9cd5e643a2a3a19d800e0d8332d89e1bae7c288ec27d5e",
+      "size": 24445824,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "anniversary_2nd_bg/2nd_anv_title_fix2.mp4",
+      "bundleName": "title_screen/anniversary_2nd_bg",
+      "sha256": "f99e79fe8cd2e0fc4324d65c5bb343deff412d2906dfb9d4eb02d3ffe72e3015",
+      "size": 25385493,
       "width": null,
       "height": null
     },
@@ -2217,10 +2217,10 @@
       "height": null
     },
     {
-      "path": "anniversary_2nd_bg2/01-001.mp4",
+      "path": "anniversary_2nd_bg2/01.mp4",
       "bundleName": "title_screen/anniversary_2nd_bg2",
-      "sha256": "8f587fe5494abd2a9ca4da39b5c61e24a97ca8d5931d1849a6454144e18e1b57",
-      "size": 202783,
+      "sha256": "d5bfdea71bf983be7e1eb1617532e0462ce7599708451e8dad0cec24f0a915fd",
+      "size": 6151262,
       "width": null,
       "height": null
     },
@@ -3497,14 +3497,6 @@
       "height": null
     },
     {
-      "path": "anniversary_3rd_bg01/3rd_anv_title_01-001.mp4",
-      "bundleName": "title_screen/anniversary_3rd_bg01",
-      "sha256": "13fd3a3ba18a09a3406178003ab1025c5422a1b641a3ef5949fe86751a3d3211",
-      "size": 1319969,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "anniversary_3rd_bg01/3rd_anv_title_01-034.usm",
       "bundleName": "title_screen/anniversary_3rd_bg01",
       "sha256": "f8625fa7cd93c20b2f2c505fa78cfb726e8e9eec73b37b129cc23acfea3ca18e",
@@ -4737,6 +4729,14 @@
       "height": null
     },
     {
+      "path": "anniversary_3rd_bg01/3rd_anv_title_01.mp4",
+      "bundleName": "title_screen/anniversary_3rd_bg01",
+      "sha256": "b859403ca8f427c317b62d8d8ebe665d140c8d615bd51c24472e2b14d7f8e728",
+      "size": 49077654,
+      "width": null,
+      "height": null
+    },
+    {
       "path": "anniversary_3rd_bg02/particle_line03.png",
       "bundleName": "title_screen/anniversary_3rd_bg02",
       "sha256": "73085839fd097276eec953cf0f0f0ec0ef26f91f419f18afc364b32a2790778d",
@@ -5073,14 +5073,6 @@
       "height": null
     },
     {
-      "path": "anniversary_3rd_bg02/3rd_anv_title_02-001.mp4",
-      "bundleName": "title_screen/anniversary_3rd_bg02",
-      "sha256": "13e6f231b1de74d8898d8571cf90c7d35aa16928a250094c86b4c349fb28d49d",
-      "size": 1250816,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "anniversary_3rd_bg02/3rd_anv_title_02-019.usm",
       "bundleName": "title_screen/anniversary_3rd_bg02",
       "sha256": "cf341c819422c0efb48c49d5f981838176a935193fe0d78260ca7d222a763570",
@@ -5305,6 +5297,14 @@
       "height": null
     },
     {
+      "path": "anniversary_3rd_bg02/3rd_anv_title_02.mp4",
+      "bundleName": "title_screen/anniversary_3rd_bg02",
+      "sha256": "1c783391e540c119396ddfbf07d1161c559d98af0cd727f408130b3b4966963e",
+      "size": 13305557,
+      "width": null,
+      "height": null
+    },
+    {
       "path": "anniversary_3rd_bg03/3rd_anv_title_03-010.usm",
       "bundleName": "title_screen/anniversary_3rd_bg03",
       "sha256": "93eb696948ed95b4221d6c34afe7e83cc6cd544031e9de7a6134f07ac41402fc",
@@ -5481,10 +5481,10 @@
       "height": null
     },
     {
-      "path": "anniversary_3rd_bg03/3rd_anv_title_03-001.mp4",
+      "path": "anniversary_3rd_bg03/3rd_anv_title_03.mp4",
       "bundleName": "title_screen/anniversary_3rd_bg03",
-      "sha256": "2ea38ebceab4749733f21681d7cd019e995f5267fe0dd82f67c93479a8e2125c",
-      "size": 1487092,
+      "sha256": "4f2d13d39d3c5d4973679ddb8d72cbfe931c52f6a51e19a7da59e756a6ed0121",
+      "size": 23745309,
       "width": null,
       "height": null
     },
@@ -6281,20 +6281,20 @@
       "height": null
     },
     {
-      "path": "anniversary_3rd_bg04/3rd_anv_title_04-001.mp4",
-      "bundleName": "title_screen/anniversary_3rd_bg04",
-      "sha256": "d98cabdf734b58fea7037ffbe78b7b629de9d18cbaa465cea4f6e08895a3a972",
-      "size": 1178424,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "anniversary_3rd_bg04/tex_title_obi03-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg04",
       "sha256": "12312f8783622539277360bc09da07608306059fc7b367202f9f12a46a116438",
       "size": 148300,
       "width": 2048,
       "height": 99
+    },
+    {
+      "path": "anniversary_3rd_bg04/3rd_anv_title_04.mp4",
+      "bundleName": "title_screen/anniversary_3rd_bg04",
+      "sha256": "55a1b644903600ab8e90cb3fff61e2db58aaf97968c5fa9fd1d9992fc6103714",
+      "size": 11827192,
+      "width": null,
+      "height": null
     },
     {
       "path": "anniversary_3rd_bg05/tex_sekai_03.png",
@@ -6577,14 +6577,6 @@
       "height": null
     },
     {
-      "path": "anniversary_3rd_bg05/3rd_anv_title_05-001.mp4",
-      "bundleName": "title_screen/anniversary_3rd_bg05",
-      "sha256": "58531a8a452f3fbac8b1cdc420875d0defc9b3ae2f5fdd8608dca976262180a6",
-      "size": 1126459,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "anniversary_3rd_bg05/3rd_anv_title_05-013.usm",
       "bundleName": "title_screen/anniversary_3rd_bg05",
       "sha256": "c2f881093ab2fed5fc1e4428336a3248d72ded9f2314df35f4be9dcb62f3bdcf",
@@ -6753,18 +6745,18 @@
       "height": null
     },
     {
-      "path": "anniversary_3rd_bg05_2/3rd_anv_title_05_2-001.usm",
-      "bundleName": "title_screen/anniversary_3rd_bg05_2",
-      "sha256": "237228915e99ef297241e3286cdb0cc8ff812381021e731a1c5b9fa413d6c2bc",
-      "size": 262144,
+      "path": "anniversary_3rd_bg05/3rd_anv_title_05.mp4",
+      "bundleName": "title_screen/anniversary_3rd_bg05",
+      "sha256": "9f1b5ace464b3a5eab2157406c5e2af0175b65d55458d67227fcfe19ee9ace8f",
+      "size": 8215721,
       "width": null,
       "height": null
     },
     {
-      "path": "anniversary_3rd_bg05_2/3rd_anv_title_05_2-001.mp4",
+      "path": "anniversary_3rd_bg05_2/3rd_anv_title_05_2-001.usm",
       "bundleName": "title_screen/anniversary_3rd_bg05_2",
-      "sha256": "2a4970b3e48e28f8dec7f2ec492398f14541a6d8e2bf0f7472a343ca5d21f334",
-      "size": 144513,
+      "sha256": "237228915e99ef297241e3286cdb0cc8ff812381021e731a1c5b9fa413d6c2bc",
+      "size": 262144,
       "width": null,
       "height": null
     },
@@ -7193,6 +7185,14 @@
       "height": null
     },
     {
+      "path": "anniversary_3rd_bg05_2/3rd_anv_title_05_2.mp4",
+      "bundleName": "title_screen/anniversary_3rd_bg05_2",
+      "sha256": "fa20e1fb6c1ca20372097e64cc81dbe62282f04443499997be4f1bd0c8340a10",
+      "size": 5768750,
+      "width": null,
+      "height": null
+    },
+    {
       "path": "anniversary_3rd_bg06/3rd_anv_title_06-031.usm",
       "bundleName": "title_screen/anniversary_3rd_bg06",
       "sha256": "030bb025ecc483b0b09d252a4fbc8b60afbf129f4c7867da1b2fbe70d8c15241",
@@ -7365,14 +7365,6 @@
       "bundleName": "title_screen/anniversary_3rd_bg06",
       "sha256": "bc6d0c0010a1c535d891bef543d68f22e70f543bfc9f03f86795232849ba8bdc",
       "size": 2097152,
-      "width": null,
-      "height": null
-    },
-    {
-      "path": "anniversary_3rd_bg06/3rd_anv_title_06-001.mp4",
-      "bundleName": "title_screen/anniversary_3rd_bg06",
-      "sha256": "f7debd8cd1d1cb765e9843c63791dd1b8a4e0dbfb94f55f46ed796b5d7b801dc",
-      "size": 1133246,
       "width": null,
       "height": null
     },
@@ -7617,6 +7609,14 @@
       "height": 512
     },
     {
+      "path": "anniversary_3rd_bg06/3rd_anv_title_06.mp4",
+      "bundleName": "title_screen/anniversary_3rd_bg06",
+      "sha256": "d0a323f3c41c8c609116ad2f2a0a2da38385837a11718a61000ed20e4f82a262",
+      "size": 9762851,
+      "width": null,
+      "height": null
+    },
+    {
       "path": "anniversary_3rd_bg07/3rd_anv_title_07-010.usm",
       "bundleName": "title_screen/anniversary_3rd_bg07",
       "sha256": "b578c3280bd01777a48ff842feee1af6b15ef10531486c4f7b37800bf5c0ad48",
@@ -7629,14 +7629,6 @@
       "bundleName": "title_screen/anniversary_3rd_bg07",
       "sha256": "548bba3a19e5e2be41e471e1b58a3ddbbf875076ff0032f816572905b0390495",
       "size": 2097152,
-      "width": null,
-      "height": null
-    },
-    {
-      "path": "anniversary_3rd_bg07/3rd_anv_title_07-001.mp4",
-      "bundleName": "title_screen/anniversary_3rd_bg07",
-      "sha256": "78268fa46a920fe6ee1405bc4f9608ffd8252fb5e492b025f94c3628291e8ec7",
-      "size": 1575841,
       "width": null,
       "height": null
     },
@@ -7845,6 +7837,14 @@
       "bundleName": "title_screen/anniversary_3rd_bg07",
       "sha256": "e002ed20b3d970d9fa1b60f4f5727adc7b4093c76b37b6004059cca433d94898",
       "size": 2097152,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "anniversary_3rd_bg07/3rd_anv_title_07.mp4",
+      "bundleName": "title_screen/anniversary_3rd_bg07",
+      "sha256": "3bc86b197a684f3fe83564045437dd2c1a5104ffc61d39a6398b6169584a870e",
+      "size": 26370946,
       "width": null,
       "height": null
     },
@@ -9241,14 +9241,6 @@
       "height": null
     },
     {
-      "path": "anniversary_4th_bg/4th_anv_title-001.mp4",
-      "bundleName": "title_screen/anniversary_4th_bg",
-      "sha256": "fb666c17a1cc9d38586e894ba82a176a2a4eec9186b133b5e0f9a9fe3f38c70b",
-      "size": 1424646,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "anniversary_4th_bg/4th_anv_title-008.usm",
       "bundleName": "title_screen/anniversary_4th_bg",
       "sha256": "ebc3578ec69ef64fb95a33b65c82837298caae5022ffe0c9febec1b77a2ddc8b",
@@ -9367,6 +9359,14 @@
       "size": 29304,
       "width": 512,
       "height": 512
+    },
+    {
+      "path": "anniversary_4th_bg/4th_anv_title.mp4",
+      "bundleName": "title_screen/anniversary_4th_bg",
+      "sha256": "394a4ffc6c124ff43fb71915166ffed149f9745d4b85fa9d2866901cb8d20a25",
+      "size": 27947925,
+      "width": null,
+      "height": null
     },
     {
       "path": "anniversary_5th_bg/tex_5th_anv_par_01.png",
@@ -9561,14 +9561,6 @@
       "height": null
     },
     {
-      "path": "anniversary_5th_bg/5th_anv_title-001.mp4",
-      "bundleName": "title_screen/anniversary_5th_bg",
-      "sha256": "8f37017ccbf5793d32a0ba3075b6b8caccff5615aa1150fe454afbefaf2fa5a5",
-      "size": 1417003,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "anniversary_5th_bg/5th_anv_title-014.usm",
       "bundleName": "title_screen/anniversary_5th_bg",
       "sha256": "96ae7f9d73380ffab44e6747600ef89f43bf0489307ef87ba9a8cb7379cf6782",
@@ -9617,6 +9609,14 @@
       "height": null
     },
     {
+      "path": "anniversary_5th_bg/5th_anv_title.mp4",
+      "bundleName": "title_screen/anniversary_5th_bg",
+      "sha256": "554f54760a759dec7fdba1593978913d6caccf455dcfd5b14b8f2c3ec0e503fb",
+      "size": 42462600,
+      "width": null,
+      "height": null
+    },
+    {
       "path": "anniversary_6th_bg/6th_anv_title-009.usm",
       "bundleName": "title_screen/anniversary_6th_bg",
       "sha256": "3a408bd4449ccc36804af365bacac414af563fe2a7a917b3f12921a95b0cc6ef",
@@ -9653,14 +9653,6 @@
       "bundleName": "title_screen/anniversary_6th_bg",
       "sha256": "4043ee9ec9f18ed8596ddd774472715b1e941f1edf066493f62a8669bff1997f",
       "size": 2097152,
-      "width": null,
-      "height": null
-    },
-    {
-      "path": "anniversary_6th_bg/6th_anv_title-001.mp4",
-      "bundleName": "title_screen/anniversary_6th_bg",
-      "sha256": "0fcb96ac80086c159930e37b625445a64022ae2dbb7f35457040ba6749c692f0",
-      "size": 833080,
       "width": null,
       "height": null
     },
@@ -9861,6 +9853,14 @@
       "bundleName": "title_screen/anniversary_6th_bg",
       "sha256": "157453a7e4cd0e842254a61b5c2e8639ac891352925e6f85b6a75755a92f98d0",
       "size": 2097152,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "anniversary_6th_bg/6th_anv_title.mp4",
+      "bundleName": "title_screen/anniversary_6th_bg",
+      "sha256": "c75644528f635802cc3d7aaab795ce50d85c6fa80ebcde6819f0cdfe0ce74f0d",
+      "size": 39725962,
       "width": null,
       "height": null
     },
