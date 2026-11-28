@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-title-screen",
+  "kind": "title_screen",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-title-screen/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-title-screen/",
+  "status": "ready"
+}
