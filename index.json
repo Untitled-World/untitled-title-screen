@@ -3,7 +3,7 @@
   "name": "untitled-title-screen",
   "kind": "title_screen",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T19:03:10.012821+00:00",
+  "updatedAt": "2026-12-08T03:45:30.656548+09:00",
   "bundleCount": 15,
   "fileCount": 236,
   "totalBytes": 192133507,
@@ -81,12 +81,13 @@
       "height": 179
     },
     {
-      "path": "anniversary_2nd_logo/tex_title_sweep_01.png",
+      "path": "anniversary_2nd_logo/tex_title_sweep_01-2.png",
       "bundleName": "title_screen/anniversary_2nd_logo",
       "sha256": "61ab6081b7d5c97065f13bc1f8127c7fab7c6373cca3c542799379c4257aabdd",
       "size": 12402,
       "width": 128,
-      "height": 128
+      "height": 128,
+      "sourceName": "tex_title_sweep_01"
     },
     {
       "path": "anniversary_2nd_logo/tex_projectSEKAI_front_3.png",
@@ -177,12 +178,13 @@
       "height": 80
     },
     {
-      "path": "anniversary_2nd_logo/tex_common_glow_01.png",
+      "path": "anniversary_2nd_logo/tex_common_glow_01-2.png",
       "bundleName": "title_screen/anniversary_2nd_logo",
       "sha256": "2c71163409b0ad997fb1190d11ab066740bfc88d8334277418493cc52ebdba3d",
       "size": 25390,
       "width": 256,
-      "height": 256
+      "height": 256,
+      "sourceName": "tex_common_glow_01"
     },
     {
       "path": "anniversary_2nd_logo/tex_projectSEKAI_front_4.png",
@@ -209,12 +211,13 @@
       "height": 80
     },
     {
-      "path": "anniversary_2nd_logo/tex_title_sweep_01-2.png",
+      "path": "anniversary_2nd_logo/tex_title_sweep_01.png",
       "bundleName": "title_screen/anniversary_2nd_logo",
       "sha256": "c04c8a7b6d6cddd4dd83009766793c92a85fd07c01fd6319ee2538f168261b1f",
       "size": 12432,
       "width": 128,
-      "height": 128
+      "height": 128,
+      "sourceName": "tex_title_sweep_01-2"
     },
     {
       "path": "anniversary_2nd_logo/tex_title_logo_mult_01.png",
@@ -225,12 +228,13 @@
       "height": 416
     },
     {
-      "path": "anniversary_2nd_logo/tex_title_logo_all_01.png",
+      "path": "anniversary_2nd_logo/tex_title_logo_all_01-2.png",
       "bundleName": "title_screen/anniversary_2nd_logo",
       "sha256": "acf3abd3964a4bb7552b3dea459f4b3e13d83ffff37491fa86b7d8527708472a",
       "size": 120653,
       "width": 786,
-      "height": 307
+      "height": 307,
+      "sourceName": "tex_title_logo_all_01"
     },
     {
       "path": "anniversary_2nd_logo/tex_projectSEKAI_front_04.png",
@@ -265,12 +269,13 @@
       "height": 175
     },
     {
-      "path": "anniversary_2nd_logo/tex_title_logo_all_01-2.png",
+      "path": "anniversary_2nd_logo/tex_title_logo_all_01.png",
       "bundleName": "title_screen/anniversary_2nd_logo",
       "sha256": "e96df0a3cc5d5ad1baa115f3451eb88004c11978c3397e72b643665391915ab1",
       "size": 119884,
       "width": 786,
-      "height": 307
+      "height": 307,
+      "sourceName": "tex_title_logo_all_01-2"
     },
     {
       "path": "anniversary_2nd_logo/tex_title_logo_all_02.png",
@@ -441,12 +446,13 @@
       "height": 43
     },
     {
-      "path": "anniversary_2nd_logo/tex_anniversary_2nd_subtitle_02.png",
+      "path": "anniversary_2nd_logo/tex_anniversary_2nd_subtitle_02_tex_anniversary_2nd_subtitle.png",
       "bundleName": "title_screen/anniversary_2nd_logo",
       "sha256": "915fe84877b2a293408ef63a531738c3ef822db5ecf863650f3c7bc57662ae84",
       "size": 42663,
       "width": 507,
-      "height": 151
+      "height": 151,
+      "sourceName": "tex_anniversary_2nd_subtitle_02"
     },
     {
       "path": "anniversary_2nd_logo/tex_title_logo_all_02_feat.png",
@@ -457,20 +463,22 @@
       "height": 20
     },
     {
-      "path": "anniversary_2nd_logo/tex_common_glow_01-2.png",
+      "path": "anniversary_2nd_logo/tex_common_glow_01.png",
       "bundleName": "title_screen/anniversary_2nd_logo",
       "sha256": "22fb28a3ba5fce4aa5aa29fcc5785ad146ed1a632813d956ddd920c17904d82b",
       "size": 25040,
       "width": 256,
-      "height": 256
+      "height": 256,
+      "sourceName": "tex_common_glow_01-2"
     },
     {
-      "path": "anniversary_2nd_logo/tex_anniversary_2nd_subtitle_02-2.png",
+      "path": "anniversary_2nd_logo/tex_anniversary_2nd_subtitle_02_tex_anniversary_2nd_subtitle_01.png",
       "bundleName": "title_screen/anniversary_2nd_logo",
       "sha256": "cf2b607f998ea7bc35fdcd1b33991726ceaf40c4e89f507c670cb744682663a7",
       "size": 39701,
       "width": 512,
-      "height": 111
+      "height": 111,
+      "sourceName": "tex_anniversary_2nd_subtitle_02-2"
     },
     {
       "path": "anniversary_2nd_logo/03_L.png",
@@ -697,12 +705,13 @@
       "height": 86
     },
     {
-      "path": "anniversary_3rd_logo/tex_logo_projectSEKAI_back.png",
+      "path": "anniversary_3rd_logo/tex_logo_projectSEKAI_back-2.png",
       "bundleName": "title_screen/anniversary_3rd_logo",
       "sha256": "ef9e4fa12198b1471ab7b4e19a251e971e59007ce636235f2dffcd84d87833ae",
       "size": 14552,
       "width": 212,
-      "height": 140
+      "height": 140,
+      "sourceName": "tex_logo_projectSEKAI_back"
     },
     {
       "path": "anniversary_3rd_logo/o_01_star-2.png",
@@ -1177,12 +1186,13 @@
       "height": 14
     },
     {
-      "path": "anniversary_3rd_logo/tex_logo_projectSEKAI_back-2.png",
+      "path": "anniversary_3rd_logo/tex_logo_projectSEKAI_back.png",
       "bundleName": "title_screen/anniversary_3rd_logo",
       "sha256": "ba61823a733e32024c1fa9c6d42c2047daf27440acd69552ce665ade053fe226",
       "size": 14380,
       "width": 212,
-      "height": 140
+      "height": 140,
+      "sourceName": "tex_logo_projectSEKAI_back-2"
     },
     {
       "path": "anniversary_3rd_logo/tex_title_logo_all_02_feat-2.png",
@@ -1529,12 +1539,13 @@
       "height": 243
     },
     {
-      "path": "default_logo/tex_common_glow_01.png",
+      "path": "default_logo/tex_common_glow_01-2.png",
       "bundleName": "title_screen/default_logo",
       "sha256": "2c71163409b0ad997fb1190d11ab066740bfc88d8334277418493cc52ebdba3d",
       "size": 25390,
       "width": 256,
-      "height": 256
+      "height": 256,
+      "sourceName": "tex_common_glow_01"
     },
     {
       "path": "default_logo/07_U.png",
@@ -1617,12 +1628,13 @@
       "height": 24
     },
     {
-      "path": "default_logo/tex_common_glow_01-2.png",
+      "path": "default_logo/tex_common_glow_01.png",
       "bundleName": "title_screen/default_logo",
       "sha256": "22fb28a3ba5fce4aa5aa29fcc5785ad146ed1a632813d956ddd920c17904d82b",
       "size": 25040,
       "width": 256,
-      "height": 256
+      "height": 256,
+      "sourceName": "tex_common_glow_01-2"
     },
     {
       "path": "default_logo/tex_projectSEKAI_front.png",
@@ -1833,28 +1845,31 @@
       "height": 165
     },
     {
-      "path": "default_start_effect/tex_common_tri_02.png",
+      "path": "default_start_effect/tex_common_tri_02-2.png",
       "bundleName": "title_screen/default_start_effect",
       "sha256": "dbad8d68229200ab4f8cc709f3dd7f3d7fe603ccf2ad7cb2dfa3adf1a13263e4",
       "size": 5533,
       "width": 128,
-      "height": 117
+      "height": 117,
+      "sourceName": "tex_common_tri_02"
     },
     {
-      "path": "default_start_effect/tex_common_tri_03.png",
+      "path": "default_start_effect/tex_common_tri_03-2.png",
       "bundleName": "title_screen/default_start_effect",
       "sha256": "8193c1207331f805be49bad45b7433c43ee77b74536b718626808a27d5eca854",
       "size": 6968,
       "width": 124,
-      "height": 114
+      "height": 114,
+      "sourceName": "tex_common_tri_03"
     },
     {
-      "path": "default_start_effect/tex_common_tri_01.png",
+      "path": "default_start_effect/tex_common_tri_01-2.png",
       "bundleName": "title_screen/default_start_effect",
       "sha256": "5136ce6e460c35065c2e8fa71829318f9f27ea0605be77679c5789a3546d2aa8",
       "size": 3867,
       "width": 128,
-      "height": 117
+      "height": 117,
+      "sourceName": "tex_common_tri_01"
     },
     {
       "path": "default_start_effect/tex_select_common_tri_01.png",
@@ -1873,28 +1888,31 @@
       "height": 64
     },
     {
-      "path": "default_start_effect/tex_common_tri_03-2.png",
+      "path": "default_start_effect/tex_common_tri_03.png",
       "bundleName": "title_screen/default_start_effect",
       "sha256": "82c99bf017576e0db4269d4be4bec4d025f1af87f0e9dfc6a9e5be31215e2a00",
       "size": 7125,
       "width": 128,
-      "height": 128
+      "height": 128,
+      "sourceName": "tex_common_tri_03-2"
     },
     {
-      "path": "default_start_effect/tex_common_tri_01-2.png",
+      "path": "default_start_effect/tex_common_tri_01.png",
       "bundleName": "title_screen/default_start_effect",
       "sha256": "d8230f494bab9880f689d216a8f251b613940eadb41dec9cb3eda5e08fe03a9a",
       "size": 3826,
       "width": 128,
-      "height": 128
+      "height": 128,
+      "sourceName": "tex_common_tri_01-2"
     },
     {
-      "path": "default_start_effect/tex_common_tri_02-2.png",
+      "path": "default_start_effect/tex_common_tri_02.png",
       "bundleName": "title_screen/default_start_effect",
       "sha256": "4bff72d67e1bc0b847f68dc9d34e3525ddbb05ef9967c5831d6d2cd993b20bbb",
       "size": 5482,
       "width": 128,
-      "height": 128
+      "height": 128,
+      "sourceName": "tex_common_tri_02-2"
     }
   ],
   "bundles": [
