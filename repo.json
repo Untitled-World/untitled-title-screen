@@ -4,6 +4,10 @@
   "kind": "title_screen",
   "mode": "parent-only",
   "childManaged": false,
+  "children": [
+    "untitled-title-screen-anniversary-3rd-bg",
+    "untitled-title-screen-anniversary-bg"
+  ],
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-title-screen/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-title-screen/",
